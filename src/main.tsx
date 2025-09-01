@@ -7,10 +7,12 @@ import { TrafficLightWithEffect } from './useEffect/TrafficLightWithEffect'
 import { TrafficLightWithEffectWithHook } from './useEffect/TrafficLightWithEffectWithHook'
 import { PokemonPage } from './03-examples/PokemonPage'
 import FocusScreen from './04-UseRef/FocusScreen'
+import { TasksApp } from './05-useReducer/TaskApp'
+import { ScrambleWords } from './05-useReducer/ScrambleWords'
 
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <FocusScreen />
+    <ScrambleWords />
   </StrictMode>,
 )
